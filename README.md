@@ -10,5 +10,6 @@
 
 - Ph.D Petre Lameski
 - Ph.D Ljupco Antovski
+- Asst. Elena Atanasoska
 
 
