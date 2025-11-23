@@ -1,15 +1,15 @@
-# DAS Project
+## Дизајн и архитектура на софтвер
 
-## Team Members
+## Членови
 
-- Mihaela Kovchegarska 231068
-- Jovana Meceva 231124
-- Viktor Petrovski 231150
+- Михаела Ковчегарска 231068
+- Јована Мечева 231124
+- Виктор Петровски 231150
 
-## Mentored By
+## Ментори
 
-- Ph.D Petre Lameski
-- Ph.D Ljupco Antovski
-- Asst. Elena Atanasoska
+- проф. д-р Петре Ламески
+- проф. д-р Љупчо Антовски
+- ас. Елена Атанасоска
 
 
