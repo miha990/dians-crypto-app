@@ -6,7 +6,7 @@ function List() {
     const [coins, setCoins] = useState([]);
     const [loading, setLoading] = useState(false);
     const [page, setPage] = useState(0);
-    const size = 50; // број на записи по страница
+    const size = 50; 
 
     useEffect(() => {
         const fetchCoins = async () => {
@@ -17,7 +17,7 @@ function List() {
 
                 const data = await res.json();
 
-                // Твојот backend враќа директно List<CoinData>
+                
                 if (Array.isArray(data)) {
                     setCoins(data);
                 } else {
