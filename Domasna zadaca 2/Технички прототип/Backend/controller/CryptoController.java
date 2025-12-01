@@ -21,7 +21,6 @@ public class CryptoController {
         this.repo = repo;
     }
 
-    // GET /api/coins
     @GetMapping
     public List<CoinData> getAll(
             @RequestParam(defaultValue = "0") int page,
@@ -32,14 +31,13 @@ public class CryptoController {
         int end = Math.min(start + size, allCoins.size());
 
         if (start > allCoins.size()) {
-            return List.of(); // празна листа ако page е надвор
+            return List.of(); 
         }
 
         return allCoins.subList(start, end);
     }
 
 
-    // POST /api/coins
     @PostMapping
     public CoinData create(@RequestBody CoinData coin) {
         repo.save(coin);
