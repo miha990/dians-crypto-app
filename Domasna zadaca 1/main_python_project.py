@@ -50,7 +50,7 @@ def safe_get(url, params=None, headers=None, timeout=30, max_retries=6):
 def filter1_get_top_cmc(top_n=TOP_N, min_24h_volume=MIN_24H_VOLUME):
     name = "Filter 1 - CoinMarketCap: get top"
     t0 = now_ts(); timer_log(name, t0)
-    headers = {"X-CMC_PRO_API_KEY": "a15bd75d74c0430ea91fa5c158d4d007"}
+    headers = {"X-CMC_PRO_API_KEY": "API_KEY"}
     url = "https://pro-api.coinmarketcap.com/v1/cryptocurrency/listings/latest"
     results = []
     start = 1
