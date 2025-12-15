@@ -19,7 +19,7 @@ public class LSTMRepository {
 
         try (BufferedReader br = new BufferedReader(new FileReader(filePath))) {
             String line;
-            br.readLine(); // прескокни ја header линијата
+            br.readLine(); 
             while ((line = br.readLine()) != null) {
                 String[] values = line.split(",");
                 if(values.length < 5) continue;
