@@ -18,7 +18,6 @@ symbols = df["Symbol"].unique()
 lookback = 30
 N = 7
 
-# >>> НОВО <<<
 all_forecasts = []
 all_metrics = []
 
@@ -100,7 +99,6 @@ for symbol in symbols:
     print(f"MAPE: {mape_val:.2f}%")
     print(f"R2:   {r2_val:.4f}")
 
-    # >>> НОВО: зачувување на метрики <<<
     all_metrics.append({
         "Symbol": symbol,
         "RMSE": rmse_val,
