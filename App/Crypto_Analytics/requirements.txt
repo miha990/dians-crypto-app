@@ -1,0 +1,23 @@
+# Web Server
+fastapi
+uvicorn
+python-multipart
+
+# Data & TA
+pandas
+numpy
+ta
+ta-lib
+
+# Machine Learning & NLP
+scikit-learn
+tensorflow
+keras
+torch
+transformers
+nltk
+feedparser
+tqdm
+
+# API & Utils
+requests
