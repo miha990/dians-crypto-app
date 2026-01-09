@@ -1,0 +1,43 @@
+version: '3.8'
+
+services:
+  frontend:
+    build: ./Crypto_Frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+
+  backend:
+    build: ./Crypto_Backend
+    ports:
+      - "8080:8080"
+    environment:
+      - LSTM_SERVICE_URL=http://lstm-service:8000
+      - TECH_SERVICE_URL=http://tech-service:8000
+      - SENTIMENT_SERVICE_URL=http://sentiment-service:8000
+      - ONCHAIN_SERVICE_URL=http://onchain-service:8000
+
+  lstm-service:
+    build: ./Crypto_Analytics
+    command: uvicorn lstm_micro:app --host 0.0.0.0 --port 8000
+    volumes:
+      - ./Crypto_Analytics:/app
+
+  tech-service:
+    build: ./Crypto_Analytics
+    command: uvicorn technical_micro:app --host 0.0.0.0 --port 8000
+    volumes:
+      - ./Crypto_Analytics:/app
+
+  sentiment-service:
+    build: ./Crypto_Analytics
+    command: uvicorn sentiment_micro:app --host 0.0.0.0 --port 8000
+    volumes:
+      - ./Crypto_Analytics:/app
+
+  onchain-service:
+    build: ./Crypto_Analytics
+    command: uvicorn onchain_micro:app --host 0.0.0.0 --port 8000
+    volumes:
+      - ./Crypto_Analytics:/app
