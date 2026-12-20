@@ -1,4 +1,4 @@
-# Crypto Analytics App
+# Crypto Analytics App 
 
 ## Project Overview
 
