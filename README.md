@@ -1,35 +1,35 @@
-# Crypto Analytics Аpp
+# Crypto Analytics App
 
-## Опис на проектот
+## Project Overview
 
-Проектот претставува веб-апликација за анализа на глобалниот пазар на криптовалути, со можност за историска анализа, споредба на криптовалути и визуелизација на пазарни податоци.
+A web application for analyzing the global cryptocurrency market, providing historical market analysis, cryptocurrency comparisons, and interactive data visualizations.
 
-## Главни цели
+## Key Features
 
-- Прибирање и обработка на податоци за криптовалути.
-- Историска анализа на пазарните движења.
-- Споредба на криптовалути врз основа на пазарни показатели.
-- Визуелизација на податоците преку интерактивни графици.
-- Автоматско ажурирање и организирање на податоците.
+- Collecting and processing cryptocurrency market data.
+- Historical analysis of cryptocurrency price movements.
+- Comparing cryptocurrencies based on key market indicators.
+- Visualizing market data through interactive charts.
+- Automated data updates and structured data management.
 
-## Технологии
+## Technologies
 
-| Технологија | Примена |
+| Technology | Purpose |
 |---|---|
-| Python | Backend и обработка на податоци |
-| React.js | Frontend и кориснички интерфејс |
-| JavaScript | Frontend логика |
-| CSV / JSON | Структурирање и складирање податоци |
-| CoinMarketCap API | Информации за криптовалути и пазарна капитализација |
-| Binance API | Историски OHLC податоци и обем на тргување |
+| Python | Backend development and data processing |
+| React.js | Frontend development and user interface |
+| JavaScript | Frontend logic and interactivity |
+| CSV / JSON | Data storage and organization |
+| CoinMarketCap API | Cryptocurrency information and market capitalization |
+| Binance API | Historical OHLC data and trading volume |
 
-## Извори на податоци
+## Data Sources
 
-- **CoinMarketCap API** – избор на топ 1000 активни криптовалути и пазарни информации.
-- **Binance API** – историски дневни податоци за цени и обем на тргување, каде што се достапни.
+- **CoinMarketCap API** – Provides a selection of the top 1,000 active cryptocurrencies and relevant market information.
+- **Binance API** – Provides historical daily price and trading volume data where available.
 
-## Архитектура
+## Architecture
 
-- **Backend:** Python – прибирање, обработка и анализа на податоци.
-- **Frontend:** React.js – прикажување на податоци и интерактивни визуелизации.
-- **Storage:** CSV / JSON – организирање на податоците.
+- **Backend:** Python – Responsible for data collection, processing, and analysis.
+- **Frontend:** React.js – Handles data presentation and interactive visualizations.
+- **Storage:** CSV / JSON – Used for structured data storage and organization.
